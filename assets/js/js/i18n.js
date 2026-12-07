@@ -58,7 +58,7 @@ const translations = {
         "team-member-2-pos": "Chief Investment Officer",
         "team-member-2-bio": "Especialista en mercados emergentes y estrategias de inversión alternativa.",
         "team-member-3-pos": "Head of Trusts & Estates",
-        "team-member-3-bio": "Abogado especializado en fideicomisos, fundaciones y planificación sucesoral.",
+        "team-member-3-bio": "Abogada especializada en fideicomisos, fundaciones y planificación sucesoral.",
         "team-member-4-pos": "Directora de Relaciones con Clientes",
         "team-member-4-bio": "Experta en onboarding de clientes internacionales y compliance regulatorio.",
         "faq-title": "Preguntas Frecuentes",
