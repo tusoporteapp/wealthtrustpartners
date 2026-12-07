@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /_manual_backup_2026_05_16/
+Disallow: /wealthtrustpartners/
+Disallow: /starter-page.html
+Disallow: /service-details.html
+Disallow: /portfolio-details.html
+
+Sitemap: https://wealthtrustpartners.com/sitemap.xml
